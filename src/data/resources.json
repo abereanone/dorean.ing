@@ -106,5 +106,41 @@
     "title": "Link Directory",
     "bio": "A directory of the other websites Michael Coughlin builds and maintains.",
     "sortOrder": 80
+  },
+  {
+    "id": "usa",
+    "logo": "/images/resources/usa.png",
+    "name": "A Patriot's Catechism",
+    "url": "https://usa.catechize.ing/",
+    "title": "Site",
+    "bio": "Questions and answers about the United States Constitution.",
+    "sortOrder": 61
+  },
+  {
+    "id": "suffering",
+    "logo": "/images/resources/suffering.png",
+    "name": "Catechism of Suffering",
+    "url": "https://suffering.catechize.ing/",
+    "title": "Site",
+    "bio": "Sixty questions and answers on affliction by Matthew Statler, pastor and biblical counselor.",
+    "sortOrder": 62
+  },
+  {
+    "id": "biblicalcounsel",
+    "logo": "/images/resources/biblicalcounsel.png",
+    "name": "Biblical Counseling",
+    "url": "https://biblicalcounsel.ing/",
+    "title": "Site",
+    "bio": "Questions and answers on counseling from the sufficient Word of God.",
+    "sortOrder": 63
+  },
+  {
+    "id": "abolition",
+    "logo": "/images/resources/abolition.png",
+    "name": "abolition.ing",
+    "url": "https://abolition.ing/",
+    "title": "Site",
+    "bio": "Questions and answers on abolishing abortion.",
+    "sortOrder": 64
   }
 ]
